@@ -1,0 +1,102 @@
+{
+ "panels": [
+  {
+   "panel": "openadmin",
+   "label": "Admin panel (OpenAdmin)",
+   "started": "2026-12-16T22:03:35.487Z",
+   "duration_s": 12,
+   "passed": 1,
+   "failed": 1,
+   "flaky": 0,
+   "skipped": 643,
+   "total": 645,
+   "commit": "6dc5d64",
+   "run_url": "https://github.com/stefanpejcic/openadmin/actions/runs/49915797990",
+   "failed_tests": [
+    {
+     "file": "0-podman_delete_unused.spec.ts",
+     "title": "baseline: system containers are listed and disk usage works"
+    }
+   ]
+  },
+  {
+   "panel": "openpanel",
+   "label": "User panel (OpenPanel)",
+   "started": "2026-12-16T23:12:33.692Z",
+   "duration_s": 3762,
+   "passed": 571,
+   "failed": 16,
+   "flaky": 0,
+   "skipped": 97,
+   "total": 684,
+   "commit": "1989c26",
+   "run_url": "https://github.com/stefanpejcic/OpenPanel/actions/runs/49928787467",
+   "failed_tests": [
+    {
+     "file": "api_all_endpoints.spec.ts",
+     "title": "every GET answers without a server error"
+    },
+    {
+     "file": "postgresql.spec.ts",
+     "title": "change password"
+    },
+    {
+     "file": "drupal.spec.ts",
+     "title": "1. install app"
+    },
+    {
+     "file": "prestashop.spec.ts",
+     "title": "1. install app"
+    },
+    {
+     "file": "website_builder.spec.ts",
+     "title": "website builder"
+    },
+    {
+     "file": "wordpress.spec.ts",
+     "title": "install wordpress"
+    },
+    {
+     "file": "wordpress.spec.ts",
+     "title": "wp-admin autologin"
+    },
+    {
+     "file": "wordpress.spec.ts",
+     "title": "general options"
+    },
+    {
+     "file": "wordpress.spec.ts",
+     "title": "wp-admin - upgrade wordpress core"
+    },
+    {
+     "file": "serial/docker.spec.ts",
+     "title": "edit cpu, ram and toggle container state for all rows"
+    },
+    {
+     "file": "serial/domains.spec.ts",
+     "title": "editing a cname keeps an external target absolute"
+    },
+    {
+     "file": "serial/php_config.spec.ts",
+     "title": "edit php options"
+    },
+    {
+     "file": "serial/varnish_cache.spec.ts",
+     "title": "enable varnish"
+    },
+    {
+     "file": "serial/varnish_cache.spec.ts",
+     "title": "should show domains table and enable Varnish"
+    },
+    {
+     "file": "serial/varnish_cache.spec.ts",
+     "title": "should display container log and show Varnish Cache & Container stats"
+    },
+    {
+     "file": "serial/varnish_cache.spec.ts",
+     "title": "disable varnish"
+    }
+   ]
+  }
+ ]
+}
