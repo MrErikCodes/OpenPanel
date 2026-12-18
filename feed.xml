@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom"><title>OpenPanel vulnerability feed</title><id>urn:openpanel-vulnfeed</id>
-<link href="https://openpanel.com/security/vulnerabilities/"/><updated>2026-12-17T14:48:23+00:00</updated>
+<link href="https://openpanel.com/security/vulnerabilities/"/><updated>2026-12-18T11:28:09+00:00</updated>
+<entry><id>urn:openpanel-vulnfeed:CVE-2026-133553|crun</id><title>[HIGH] crun: CVE-2026-133553</title>
+<updated>2026-12-18T11:28:09+00:00</updated><link href="https://github.com/containers/crun/security/advisories/GHSA-pr58-cg48-f76c"/><summary>vulnerable &gt;= 0.9, &lt; 1.32, fixed in 1.32. TOCTOU in tmpcopyup lets a container sharing a volume make crun write to host files such as /proc/sys</summary></entry>
 <entry><id>urn:openpanel-vulnfeed:CVE-2026-31789|corentinth/it-tools:latest|libcrypto3</id><title>[CRITICAL] corentinth/it-tools:latest: CVE-2026-31789</title>
 <updated>2026-12-17T14:48:23+00:00</updated><link href="https://avd.aquasec.com/nvd/cve-2026-31789"/><summary>Affects our version. libcrypto3 3.3.2-r0, fixed in 3.3.7-r0. openssl: OpenSSL: Heap buffer overflow on 32-bit systems from large X.509 certificate processing</summary></entry>
 <entry><id>urn:openpanel-vulnfeed:CVE-2026-31789|corentinth/it-tools:latest|libssl3</id><title>[CRITICAL] corentinth/it-tools:latest: CVE-2026-31789</title>
@@ -599,6 +601,4 @@
 <updated>2026-12-17T14:48:23+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2026-109618"/><summary>Affects our version. affects 7.3.33, 7.4.33, 8.0.30, 8.1.34. PHP uses longjmp() for out-of-memory (OOM) errors to exit the current context and abort handling of the request. Some contexts may not properly account for this scenario and leave request memory in an uninitialized state before performing a</summary></entry>
 <entry><id>urn:openpanel-vulnfeed:CVE-2026-109619|PHP</id><title>[CRITICAL] PHP: CVE-2026-109619</title>
 <updated>2026-12-17T14:48:23+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2026-109619"/><summary>Affects our version. affects 5.6.40, 7.0.33, 7.1.33, 7.2.34, 7.3.33, 7.4.33, 8.0.30, 8.1.34. PHP has various global state that temporarily points into request memory. In some scenarios, global state may not be correctly reset, or may be repopulated after being reset. The global state may then refer to request memory even after it h</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2026-132165|Drupal</id><title>[CRITICAL] Drupal: CVE-2026-132165</title>
-<updated>2026-12-17T14:48:23+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2026-132165"/><summary>version not pinned, check. Missing Authentication for Critical Function vulnerability in Drupal Drupal core allows Exploiting Incorrectly Configured Access Control Security Levels. This issue affects Drupal core versions: from 0.0.0 to 10.6.22, from 11.0.0 to 11.3.22</summary></entry>
 </feed>

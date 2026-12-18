@@ -1,5 +1,28 @@
 [
 {
+"key": "CVE-2026-133553|crun",
+"id": "CVE-2026-133553",
+"aliases": [
+"GHSA-pr58-cg48-f76c"
+],
+"component": "crun",
+"source": "ghsa",
+"title": "TOCTOU in tmpcopyup lets a container sharing a volume make crun write to host files such as /proc/sys",
+"severity": "HIGH",
+"ranges": [
+[
+">= 0.9, < 1.32",
+"1.32"
+]
+],
+"url": "https://github.com/containers/crun/security/advisories/GHSA-pr58-cg48-f76c",
+"published": "2026-12-18T06:46:36Z",
+"affected": null,
+"detail": "vulnerable >= 0.9, < 1.32, fixed in 1.32",
+"first_seen": "2026-12-18T11:28:09+00:00",
+"status": "open"
+},
+{
 "key": "CVE-2026-31789|corentinth/it-tools:latest|libcrypto3",
 "id": "CVE-2026-31789",
 "component": "corentinth/it-tools:latest",
@@ -5954,37 +5977,5 @@
 "since": "2026-12-11",
 "patch": "php-builder/0255-Avoid-state-corruption-via-bailout.patch"
 }
-},
-{
-"key": "CVE-2026-132165|Drupal",
-"id": "CVE-2026-132165",
-"component": "Drupal",
-"source": "nvd",
-"title": "Missing Authentication for Critical Function vulnerability in Drupal Drupal core allows Exploiting Incorrectly Configured Access Control Security Levels. This issue affects Drupal core versions: from 0.0.0 to 10.6.22, from 11.0.0 to 11.3.22",
-"severity": "CRITICAL",
-"score": 9.8,
-"ranges": [
-{
-"v": "*",
-"ee": "10.6.22"
-},
-{
-"v": "*",
-"si": "11.0.0",
-"ee": "11.3.22"
-},
-{
-"v": "*",
-"si": "11.4.0",
-"ee": "11.4.13"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165",
-"published": "2026-11-26T01:17:10.290",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
 }
 ]
