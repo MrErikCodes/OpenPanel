@@ -1,5 +1,454 @@
 [
 {
+"key": "CVE-2026-37236|grafana/grafana-oss:latest|github.com/grpc-ecosystem/grpc-gateway/v2",
+"id": "CVE-2026-37236",
+"component": "grafana/grafana-oss:latest",
+"source": "trivy",
+"title": "github.com/grpc-ecosystem/grpc-gateway: github.com/grpc-ecosystem/grpc-gateway/v2: grpc-gateway: Access control bypass via X-HTTP-Method-Override header",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "github.com/grpc-ecosystem/grpc-gateway/v2",
+"installed": "v2.28.0",
+"fixed": "2.29.0",
+"detail": "github.com/grpc-ecosystem/grpc-gateway/v2 v2.28.0, fixed in 2.29.0",
+"url": "https://avd.aquasec.com/nvd/cve-2026-37236",
+"published": "2026-08-28T16:17:46.157Z",
+"aliases": [],
+"first_seen": "2026-12-22T12:50:01+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-153128|louislam/uptime-kuma:2|chromium",
+"id": "CVE-2026-153128",
+"component": "louislam/uptime-kuma:2",
+"source": "trivy",
+"title": "chromium-browser: chromium-browser: Use after free in SidePanel",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "chromium",
+"installed": "156.0.8078.79-1~deb12u1",
+"fixed": "156.0.8078.159-1~deb12u1",
+"detail": "chromium 156.0.8078.79-1~deb12u1, fixed in 156.0.8078.159-1~deb12u1",
+"url": "https://avd.aquasec.com/nvd/cve-2026-153128",
+"published": "2026-12-16T00:23:36.073Z",
+"aliases": [],
+"first_seen": "2026-12-22T12:50:01+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-153128|louislam/uptime-kuma:2|chromium-common",
+"id": "CVE-2026-153128",
+"component": "louislam/uptime-kuma:2",
+"source": "trivy",
+"title": "chromium-browser: chromium-browser: Use after free in SidePanel",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "chromium-common",
+"installed": "156.0.8078.79-1~deb12u1",
+"fixed": "156.0.8078.159-1~deb12u1",
+"detail": "chromium-common 156.0.8078.79-1~deb12u1, fixed in 156.0.8078.159-1~deb12u1",
+"url": "https://avd.aquasec.com/nvd/cve-2026-153128",
+"published": "2026-12-16T00:23:36.073Z",
+"aliases": [],
+"first_seen": "2026-12-22T12:50:01+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-rwwr-mcmf-whxp|mobile-app|plist",
+"id": "GHSA-rwwr-mcmf-whxp",
+"aliases": [
+"CVE-2026-124078"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "plist has uncontrolled recursion in its binary property-list parser",
+"severity": "HIGH",
+"affected": true,
+"detail": "plist 3.1.1, fixed in 5.0.1",
+"url": "https://osv.dev/vulnerability/GHSA-rwwr-mcmf-whxp",
+"published": "2026-11-06T21:31:32Z",
+"first_seen": "2026-12-22T12:50:01+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-vf74-3w22-p5v9|Coraza WAF",
+"id": "GHSA-vf74-3w22-p5v9",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Concurrent audit log loses a record for a long or repeated transaction id",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.2",
+"3.9.0"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-vf74-3w22-p5v9",
+"published": "2026-12-21T19:00:54Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.2, fixed in 3.9.0",
+"first_seen": "2026-12-22T12:50:01+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-2qv6-f8fr-pqwg|Coraza WAF",
+"id": "GHSA-2qv6-f8fr-pqwg",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "skipAfter skips the rest of the phase when its target rule is removed at load time",
+"severity": "MEDIUM",
+"ranges": [
+[
+"= 3.8.2",
+"3.9.0"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-2qv6-f8fr-pqwg",
+"published": "2026-12-21T19:00:52Z",
+"affected": null,
+"detail": "vulnerable = 3.8.2, fixed in 3.9.0",
+"first_seen": "2026-12-22T12:50:01+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-xw42-fxgp-mrxq|Coraza WAF",
+"id": "GHSA-xw42-fxgp-mrxq",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "SERVER_NAME keeps the Host header's letter case, port and trailing dot, so host-scoped rules can be skipped",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.2",
+"3.9.0"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-xw42-fxgp-mrxq",
+"published": "2026-12-21T19:00:50Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.2, fixed in 3.9.0",
+"first_seen": "2026-12-22T12:50:01+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-wg8m-wxc5-83f4|Coraza WAF",
+"id": "GHSA-wg8m-wxc5-83f4",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "t:htmlEntityDecode reports no change when the decoded value has the same length, so multiMatch skips it",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.2",
+"3.9.0"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-wg8m-wxc5-83f4",
+"published": "2026-12-21T19:00:49Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.2, fixed in 3.9.0",
+"first_seen": "2026-12-22T12:50:01+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-6h5w-jg32-29jh|Coraza WAF",
+"id": "GHSA-6h5w-jg32-29jh",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "t:jsDecode decodes backslash-a as BEL instead of the letter a",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.2",
+"3.9.0"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-6h5w-jg32-29jh",
+"published": "2026-12-21T19:00:47Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.2, fixed in 3.9.0",
+"first_seen": "2026-12-22T12:50:01+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-jcgr-2q8v-ffw2|Coraza WAF",
+"id": "GHSA-jcgr-2q8v-ffw2",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "jsDecode leaves code point escapes with more than six hex digits undecoded",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.8.0, <= 3.8.2",
+"3.9.0"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-jcgr-2q8v-ffw2",
+"published": "2026-12-21T19:00:45Z",
+"affected": null,
+"detail": "vulnerable >= 3.8.0, <= 3.8.2, fixed in 3.9.0",
+"first_seen": "2026-12-22T12:50:01+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-hpj3-cgmv-2vg7|Coraza WAF",
+"id": "GHSA-hpj3-cgmv-2vg7",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "t:base64Decode stops at the first byte outside the Base64 alphabet, so a stray byte hides the payload",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.2",
+"3.9.0"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-hpj3-cgmv-2vg7",
+"published": "2026-12-21T19:00:43Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.2, fixed in 3.9.0",
+"first_seen": "2026-12-22T12:50:01+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-pj3h-fm8r-q9rg|Coraza WAF",
+"id": "GHSA-pj3h-fm8r-q9rg",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "base64DecodeExt stops decoding at the first equals sign",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.2.0, <= 3.8.2",
+"3.9.0"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-pj3h-fm8r-q9rg",
+"published": "2026-12-21T19:00:41Z",
+"affected": null,
+"detail": "vulnerable >= 3.2.0, <= 3.8.2, fixed in 3.9.0",
+"first_seen": "2026-12-22T12:50:01+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-fxfj-x3w2-w4rq|Coraza WAF",
+"id": "GHSA-fxfj-x3w2-w4rq",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "@pmFromFile and @strmatch match the |hex| content notation as literal text",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.2",
+"3.9.0"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-fxfj-x3w2-w4rq",
+"published": "2026-12-21T19:00:39Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.2, fixed in 3.9.0",
+"first_seen": "2026-12-22T12:50:01+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-vcxm-4mjc-j679|Coraza WAF",
+"id": "GHSA-vcxm-4mjc-j679",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "JSON body processor drops keys whose value is an empty object or array",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.2",
+"3.9.0"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-vcxm-4mjc-j679",
+"published": "2026-12-21T19:00:37Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.2, fixed in 3.9.0",
+"first_seen": "2026-12-22T12:50:01+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-5vmv-4mmm-v8qh|Coraza WAF",
+"id": "GHSA-5vmv-4mmm-v8qh",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Keyed Uploaded-File Rule Targets Never Match in Coraza Multipart Body Processor",
+"severity": "MEDIUM",
+"ranges": [
+[
+"<= 3.8.2",
+"3.9.0"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-5vmv-4mmm-v8qh",
+"published": "2026-12-21T19:00:35Z",
+"affected": null,
+"detail": "vulnerable <= 3.8.2, fixed in 3.9.0",
+"first_seen": "2026-12-22T12:50:01+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-4xj6-mv25-3f4c|Coraza WAF",
+"id": "GHSA-4xj6-mv25-3f4c",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Coraza: backslash in a quoted multipart filename hides the extension a quoted-pair backend stores",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.2",
+"3.9.0"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-4xj6-mv25-3f4c",
+"published": "2026-12-21T19:00:33Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.2, fixed in 3.9.0",
+"first_seen": "2026-12-22T12:50:01+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-7cq8-xvrv-qg93|Coraza WAF",
+"id": "GHSA-7cq8-xvrv-qg93",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Unquoted multipart name or filename with braces or asterisk is read differently by other parsers and raises no MULTIPART_STRICT_ERROR",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.2",
+"3.9.0"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-7cq8-xvrv-qg93",
+"published": "2026-12-21T19:00:31Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.2, fixed in 3.9.0",
+"first_seen": "2026-12-22T12:50:01+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-gpvw-99g6-jxmq|Coraza WAF",
+"id": "GHSA-gpvw-99g6-jxmq",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Backslash in a quoted multipart part name is read differently by other parsers and raises no MULTIPART_STRICT_ERROR",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.2",
+"3.9.0"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-gpvw-99g6-jxmq",
+"published": "2026-12-21T19:00:29Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.2, fixed in 3.9.0",
+"first_seen": "2026-12-22T12:50:01+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-j4wj-cxgv-hhv8|Coraza WAF",
+"id": "GHSA-j4wj-cxgv-hhv8",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Multipart boundary with an apostrophe is read differently by other parsers, hiding form fields from rules",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.2",
+"3.9.0"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-j4wj-cxgv-hhv8",
+"published": "2026-12-21T19:00:27Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.2, fixed in 3.9.0",
+"first_seen": "2026-12-22T12:50:01+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-jgq8-436j-7rvc|Coraza WAF",
+"id": "GHSA-jgq8-436j-7rvc",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Multipart body processor ignores SecArgumentsLimit \u2014 unbounded ARGS_POST growth enables rule-evaluation amplification DoS",
+"severity": "MEDIUM",
+"ranges": [
+[
+"<= 3.8.2",
+"3.9.0"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-jgq8-436j-7rvc",
+"published": "2026-12-21T19:00:24Z",
+"affected": null,
+"detail": "vulnerable <= 3.8.2, fixed in 3.9.0",
+"first_seen": "2026-12-22T12:50:01+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-q5vr-wvcf-w8cg|Coraza WAF",
+"id": "GHSA-q5vr-wvcf-w8cg",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Multipart part with `filename*` and no `filename` is treated as a file, so its value never reaches `ARGS_POST`",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.2",
+"3.9.0"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-q5vr-wvcf-w8cg",
+"published": "2026-12-21T19:00:22Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.2, fixed in 3.9.0",
+"first_seen": "2026-12-22T12:50:01+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-3v33-7v5w-rmcf|Coraza WAF",
+"id": "GHSA-3v33-7v5w-rmcf",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": " XML request-body parsing can exhaust memory and crash Coraza",
+"severity": "HIGH",
+"ranges": [
+[
+"<= 3.8.2",
+"3.9.0"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-3v33-7v5w-rmcf",
+"published": "2026-12-21T19:00:20Z",
+"affected": null,
+"detail": "vulnerable <= 3.8.2, fixed in 3.9.0",
+"first_seen": "2026-12-22T12:50:01+00:00",
+"status": "open"
+},
+{
 "key": "CVE-2026-154269|Drupal",
 "id": "CVE-2026-154269",
 "component": "Drupal",
@@ -5419,548 +5868,5 @@
 "detail": "affects 5.2.3",
 "first_seen": "2026-12-17T14:48:23+00:00",
 "status": "not_affected"
-},
-{
-"key": "CVE-2020-14370|Podman",
-"id": "CVE-2020-14370",
-"component": "Podman",
-"source": "nvd",
-"title": "An information disclosure vulnerability was found in containers/podman in versions before 2.0.5. When using the deprecated Varlink API or the Docker-compatible REST API, if multiple containers are created in a short duration, the environmen",
-"severity": "MEDIUM",
-"score": 5.3,
-"ranges": [
-{
-"v": "*",
-"ee": "2.0.5"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2020-14370",
-"published": "2020-09-23T13:15:15.563",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2021-20199|Podman",
-"id": "CVE-2021-20199",
-"component": "Podman",
-"source": "nvd",
-"title": "Rootless containers run with Podman, receive all traffic with a source IP address of 127.0.0.1 (including from remote hosts). This impacts containerized applications that trust localhost (127.0.01) connections by default and do not require ",
-"severity": "MEDIUM",
-"score": 5.9,
-"ranges": [
-{
-"v": "*",
-"si": "1.8.0",
-"ee": "3.0.0"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2021-20199",
-"published": "2021-02-02T19:15:14.000",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2021-20188|Podman",
-"id": "CVE-2021-20188",
-"component": "Podman",
-"source": "nvd",
-"title": "A flaw was found in podman before 1.7.0. File permissions for non-root users running in a privileged container are not correctly checked. This flaw can be abused by a low-privileged user inside the container to access any other file in the ",
-"severity": "HIGH",
-"score": 7.0,
-"ranges": [
-{
-"v": "*",
-"ee": "1.7.0"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2021-20188",
-"published": "2021-02-11T18:15:16.177",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2021-4024|Podman",
-"id": "CVE-2021-4024",
-"component": "Podman",
-"source": "nvd",
-"title": "A flaw was found in podman. The `podman machine` function (used to create and manage Podman virtual machine containing a Podman process) spawns a `gvproxy` process on the host system. The `gvproxy` API is accessible on port 7777 on all IP a",
-"severity": "MEDIUM",
-"score": 6.5,
-"ranges": [
-{
-"v": "*",
-"si": "3.3.0",
-"ee": "3.4.3"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2021-4024",
-"published": "2021-12-23T20:15:12.210",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2022-27649|Podman",
-"id": "CVE-2022-27649",
-"component": "Podman",
-"source": "nvd",
-"title": "A flaw was found in Podman, where containers were started incorrectly with non-empty default permissions. A vulnerability was found in Moby (Docker Engine), where containers were started incorrectly with non-empty inheritable Linux process ",
-"severity": "HIGH",
-"score": 7.5,
-"ranges": [
-{
-"v": "*",
-"ee": "4.0.3"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2022-27649",
-"published": "2022-04-04T20:15:10.890",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2022-1227|Podman",
-"id": "CVE-2022-1227",
-"component": "Podman",
-"source": "nvd",
-"title": "A privilege escalation flaw was found in Podman. This flaw allows an attacker to publish a malicious image to a public registry. Once this image is downloaded by a potential victim, the vulnerability is triggered after a user runs the 'podm",
-"severity": "HIGH",
-"score": 8.8,
-"ranges": [
-{
-"v": "*",
-"ee": "4.0.0"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2022-1227",
-"published": "2022-04-29T16:15:08.753",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2019-25067|Podman",
-"id": "CVE-2019-25067",
-"component": "Podman",
-"source": "nvd",
-"title": "A vulnerability, which was classified as critical, was found in Podman and Varlink 1.5.1. This affects an unknown part of the component API. The manipulation leads to Remote Privilege Escalation. It is possible to initiate the attack remote",
-"severity": "MEDIUM",
-"score": 6.3,
-"ranges": [
-{
-"v": "1.5.1"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2019-25067",
-"published": "2022-06-09T17:15:08.313",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2022-2738|Podman",
-"id": "CVE-2022-2738",
-"component": "Podman",
-"source": "nvd",
-"title": "The version of podman as released for Red Hat Enterprise Linux 7 Extras via RHSA-2022:2190 advisory included an incorrect version of podman missing the fix for CVE-2020-8945, which was previously fixed via RHSA-2020:2117. This issue could p",
-"severity": "HIGH",
-"score": 7.5,
-"ranges": [
-{
-"v": "1.6.4-32.el7_9"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2022-2738",
-"published": "2022-09-01T21:15:09.703",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2022-2739|Podman",
-"id": "CVE-2022-2739",
-"component": "Podman",
-"source": "nvd",
-"title": "The version of podman as released for Red Hat Enterprise Linux 7 Extras via RHSA-2022:2190 advisory included an incorrect version of podman missing the fix for CVE-2020-14370, which was previously fixed via RHSA-2020:5056. This issue could ",
-"severity": "MEDIUM",
-"score": 5.3,
-"ranges": [
-{
-"v": "1.6.4-32.el7_9"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2022-2739",
-"published": "2022-09-01T21:15:09.753",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2022-2989|Podman",
-"id": "CVE-2022-2989",
-"component": "Podman",
-"source": "nvd",
-"title": "An incorrect handling of the supplementary groups in the Podman container engine might lead to the sensitive information disclosure or possible data modification if an attacker has direct access to the affected container where supplementary",
-"severity": "HIGH",
-"score": 7.1,
-"ranges": [
-{
-"v": "*"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2022-2989",
-"published": "2022-09-13T14:15:08.687",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2022-4122|Podman",
-"id": "CVE-2022-4122",
-"component": "Podman",
-"source": "nvd",
-"title": "A vulnerability was found in buildah. Incorrect following of symlinks while reading .containerignore and .dockerignore results in information disclosure.",
-"severity": "MEDIUM",
-"score": 5.3,
-"ranges": [
-{
-"v": "4.3.0"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2022-4122",
-"published": "2022-12-08T16:15:14.870",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2022-4123|Podman",
-"id": "CVE-2022-4123",
-"component": "Podman",
-"source": "nvd",
-"title": "A flaw was found in Buildah. The local path and the lowest subdirectory may be disclosed due to incorrect absolute path traversal, resulting in an impact to confidentiality.",
-"severity": "LOW",
-"score": 3.3,
-"ranges": [
-{
-"v": "4.1.0"
-},
-{
-"v": "4.1.0"
-},
-{
-"v": "4.1.0"
-},
-{
-"v": "4.1.1"
-},
-{
-"v": "4.2.0"
-},
-{
-"v": "4.2.0"
-},
-{
-"v": "4.2.0"
-},
-{
-"v": "4.2.0"
-},
-{
-"v": "4.2.1"
-},
-{
-"v": "4.3.0"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2022-4123",
-"published": "2022-12-08T16:15:14.937",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2023-0778|Podman",
-"id": "CVE-2023-0778",
-"component": "Podman",
-"source": "nvd",
-"title": "A Time-of-check Time-of-use (TOCTOU) flaw was found in podman. This issue may allow a malicious user to replace a normal file in a volume with a symlink while exporting the volume, allowing for access to arbitrary files on the host file sys",
-"severity": "MEDIUM",
-"score": 6.8,
-"ranges": [
-{
-"v": "-"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2023-0778",
-"published": "2023-03-27T21:15:10.240",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2024-3056|Podman",
-"id": "CVE-2024-3056",
-"component": "Podman",
-"source": "nvd",
-"title": "A flaw was found in Podman. This issue may allow an attacker to create a specially crafted container that, when configured to share the same IPC with at least one other container, can create a large number of IPC resources in /dev/shm. The ",
-"severity": "HIGH",
-"score": 7.7,
-"ranges": [
-{
-"v": "*",
-"ei": "5.2.0"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3056",
-"published": "2024-08-02T21:16:30.950",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2019-18837|crun",
-"id": "CVE-2019-18837",
-"component": "crun",
-"source": "nvd",
-"title": "An issue was discovered in crun before 0.10.5. With a crafted image, it doesn't correctly check whether a target is a symlink, resulting in access to files outside of the container. This occurs in libcrun/linux.c and libcrun/chroot_realpath",
-"severity": "HIGH",
-"score": 8.6,
-"ranges": [
-{
-"v": "*",
-"ee": "0.10.5"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2019-18837",
-"published": "2019-11-13T20:15:10.940",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2022-27650|crun",
-"id": "CVE-2022-27650",
-"component": "crun",
-"source": "nvd",
-"title": "A flaw was found in crun where containers were incorrectly started with non-empty default permissions. A vulnerability was found in Moby (Docker Engine) where containers were started incorrectly with non-empty inheritable Linux process capa",
-"severity": "HIGH",
-"score": 7.5,
-"ranges": [
-{
-"v": "*",
-"ee": "1.4.4"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2022-27650",
-"published": "2022-04-04T20:15:10.940",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2024-8418|aardvark-dns",
-"id": "CVE-2024-8418",
-"component": "aardvark-dns",
-"source": "nvd",
-"title": "A flaw was found in Aardvark-dns, which is vulnerable to a Denial of Service attack due to the serial processing of TCP DNS queries. An attacker can exploit this flaw by keeping a TCP connection open indefinitely, causing the server to beco",
-"severity": "HIGH",
-"score": 7.5,
-"ranges": [
-{
-"v": "1.12.0"
-},
-{
-"v": "1.12.1"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2024-8418",
-"published": "2024-09-04T15:15:15.773",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2021-21956|ImunifyAV",
-"id": "CVE-2021-21956",
-"component": "ImunifyAV",
-"source": "nvd",
-"title": "A php unserialize vulnerability exists in the Ai-Bolit functionality of CloudLinux Inc Imunify360 5.10.2. A specially-crafted malformed file can lead to potential arbitrary command execution. An attacker can provide a malicious file to trig",
-"severity": "HIGH",
-"score": 7.8,
-"ranges": [
-{
-"v": "5.8"
-},
-{
-"v": "5.9"
-},
-{
-"v": "5.10.2"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2021-21956",
-"published": "2022-04-14T20:15:08.607",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2025-26262|Linux Malware Detect",
-"id": "CVE-2025-26262",
-"component": "Linux Malware Detect",
-"source": "nvd",
-"title": "An issue in the component /internals/functions of R-fx Networks Linux Malware Detect v1.6.5 allows attackers to escalate privileges and execute arbitrary code via supplying a file that contains a crafted filename.",
-"severity": "MEDIUM",
-"score": 6.5,
-"ranges": [],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-26262",
-"published": "2025-05-06T17:15:56.867",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2025-3891|Apache httpd",
-"id": "CVE-2025-3891",
-"component": "Apache httpd",
-"source": "nvd",
-"title": "A flaw was found in the mod_auth_openidc module for Apache httpd. This flaw allows a remote, unauthenticated attacker to trigger a denial of service by sending an empty POST request when the OIDCPreservePost directive is enabled. The server",
-"severity": "HIGH",
-"score": 7.5,
-"ranges": [
-{
-"v": "-"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-3891",
-"published": "2025-04-29T12:15:32.137",
-"aliases": [],
-"affected": true,
-"detail": "affects 2.4.72",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "not_affected"
-},
-{
-"key": "CVE-2024-3566|PHP",
-"id": "CVE-2024-3566",
-"component": "PHP",
-"source": "nvd",
-"title": "A command inject vulnerability allows an attacker to perform command injection on Windows applications that indirectly depend on the CreateProcess function when the specific conditions are satisfied.",
-"severity": "CRITICAL",
-"score": 9.8,
-"ranges": [
-{
-"v": "*",
-"ee": "8.1.28"
-},
-{
-"v": "*",
-"si": "8.2.0",
-"ee": "8.2.18"
-},
-{
-"v": "*",
-"si": "8.3.0",
-"ee": "8.3.6"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3566",
-"published": "2024-04-10T16:15:16.083",
-"aliases": [],
-"affected": true,
-"detail": "affects 5.6.40, 7.0.33, 7.1.33, 7.2.34, 7.3.33, 7.4.33, 8.0.30",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "not_affected"
-},
-{
-"key": "CVE-2026-109618|PHP",
-"id": "CVE-2026-109618",
-"component": "PHP",
-"source": "nvd",
-"title": "PHP uses longjmp() for out-of-memory (OOM) errors to exit the current context and abort handling of the request. Some contexts may not properly account for this scenario and leave request memory in an uninitialized state before performing a",
-"severity": "CRITICAL",
-"score": 9.2,
-"ranges": [
-{
-"v": "*",
-"si": "7.3.0",
-"ee": "8.2.35"
-},
-{
-"v": "*",
-"si": "8.3.0",
-"ee": "8.3.36"
-},
-{
-"v": "*",
-"si": "8.4.0",
-"ee": "8.4.27"
-},
-{
-"v": "*",
-"si": "8.5.0",
-"ee": "8.5.12"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109618",
-"published": "2026-10-21T14:17:09.357",
-"aliases": [],
-"affected": true,
-"detail": "affects 7.3.33, 7.4.33, 8.0.30, 8.1.34",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "patched",
-"backport": {
-"versions": [
-"7.3.33",
-"7.4.33",
-"8.0.30",
-"8.1.34"
-],
-"since": "2026-12-11",
-"patch": "php-builder/0135-Avoid-state-corruption-via-bailout.patch"
-}
 }
 ]
