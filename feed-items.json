@@ -1,5 +1,689 @@
 [
 {
+"key": "CVE-2026-100026|huginn/huginn:latest|linux-libc-dev",
+"id": "CVE-2026-100026",
+"component": "huginn/huginn:latest",
+"source": "trivy",
+"title": "kernel: kernel: Denial of Service via stack buffer overflow in Netfilter",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.8.0-149.149",
+"fixed": "6.8.0-163.163",
+"detail": "linux-libc-dev 6.8.0-149.149, fixed in 6.8.0-163.163",
+"url": "https://avd.aquasec.com/nvd/cve-2026-100026",
+"published": "2026-11-30T14:17:18.153Z",
+"aliases": [],
+"first_seen": "2026-12-24T12:36:57+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-138814|huginn/huginn:latest|linux-libc-dev",
+"id": "CVE-2026-138814",
+"component": "huginn/huginn:latest",
+"source": "trivy",
+"title": "kernel: kernel: mutual authentication bypass in NVMe via unverified controller response",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.8.0-149.149",
+"fixed": "6.8.0-163.163",
+"detail": "linux-libc-dev 6.8.0-149.149, fixed in 6.8.0-163.163",
+"url": "https://avd.aquasec.com/nvd/cve-2026-138814",
+"published": "2026-11-30T14:17:35.207Z",
+"aliases": [],
+"first_seen": "2026-12-24T12:36:57+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-138816|huginn/huginn:latest|linux-libc-dev",
+"id": "CVE-2026-138816",
+"component": "huginn/huginn:latest",
+"source": "trivy",
+"title": "kernel: kernel: Memory corruption in nvme-rdma via improper remote key invalidation",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.8.0-149.149",
+"fixed": "6.8.0-163.163",
+"detail": "linux-libc-dev 6.8.0-149.149, fixed in 6.8.0-163.163",
+"url": "https://avd.aquasec.com/nvd/cve-2026-138816",
+"published": "2026-11-30T14:17:35.48Z",
+"aliases": [],
+"first_seen": "2026-12-24T12:36:57+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-139096|huginn/huginn:latest|linux-libc-dev",
+"id": "CVE-2026-139096",
+"component": "huginn/huginn:latest",
+"source": "trivy",
+"title": "kernel: kernel: Denial of Service via route lookup failure on dual-stack TCP sockets",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.8.0-149.149",
+"fixed": "6.8.0-163.163",
+"detail": "linux-libc-dev 6.8.0-149.149, fixed in 6.8.0-163.163",
+"url": "https://avd.aquasec.com/nvd/cve-2026-139096",
+"published": "2026-11-30T14:18:17.843Z",
+"aliases": [],
+"first_seen": "2026-12-24T12:36:57+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-139112|huginn/huginn:latest|linux-libc-dev",
+"id": "CVE-2026-139112",
+"component": "huginn/huginn:latest",
+"source": "trivy",
+"title": "kernel: kernel: Denial of Service via race condition in rnbd-srv",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.8.0-149.149",
+"fixed": "6.8.0-163.163",
+"detail": "linux-libc-dev 6.8.0-149.149, fixed in 6.8.0-163.163",
+"url": "https://avd.aquasec.com/nvd/cve-2026-139112",
+"published": "2026-11-30T14:18:20.033Z",
+"aliases": [],
+"first_seen": "2026-12-24T12:36:57+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-139113|huginn/huginn:latest|linux-libc-dev",
+"id": "CVE-2026-139113",
+"component": "huginn/huginn:latest",
+"source": "trivy",
+"title": "kernel: kernel: Denial of service via use-after-free in RNBD server",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.8.0-149.149",
+"fixed": "6.8.0-163.163",
+"detail": "linux-libc-dev 6.8.0-149.149, fixed in 6.8.0-163.163",
+"url": "https://avd.aquasec.com/nvd/cve-2026-139113",
+"published": "2026-11-30T14:18:20.167Z",
+"aliases": [],
+"first_seen": "2026-12-24T12:36:57+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-139115|huginn/huginn:latest|linux-libc-dev",
+"id": "CVE-2026-139115",
+"component": "huginn/huginn:latest",
+"source": "trivy",
+"title": "kernel: kernel: Denial of service via double free in RNBD server",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.8.0-149.149",
+"fixed": "6.8.0-163.163",
+"detail": "linux-libc-dev 6.8.0-149.149, fixed in 6.8.0-163.163",
+"url": "https://avd.aquasec.com/nvd/cve-2026-139115",
+"published": "2026-11-30T14:18:20.43Z",
+"aliases": [],
+"first_seen": "2026-12-24T12:36:57+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-139150|huginn/huginn:latest|linux-libc-dev",
+"id": "CVE-2026-139150",
+"component": "huginn/huginn:latest",
+"source": "trivy",
+"title": "kernel: kernel: Denial of Service via double reference release in nvmet-rdma",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.8.0-149.149",
+"fixed": "6.8.0-163.163",
+"detail": "linux-libc-dev 6.8.0-149.149, fixed in 6.8.0-163.163",
+"url": "https://avd.aquasec.com/nvd/cve-2026-139150",
+"published": "2026-11-30T14:18:32.91Z",
+"aliases": [],
+"first_seen": "2026-12-24T12:36:57+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-139159|huginn/huginn:latest|linux-libc-dev",
+"id": "CVE-2026-139159",
+"component": "huginn/huginn:latest",
+"source": "trivy",
+"title": "kernel: kernel: Denial of service via double-free in NVMe target subsystem",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.8.0-149.149",
+"fixed": "6.8.0-163.163",
+"detail": "linux-libc-dev 6.8.0-149.149, fixed in 6.8.0-163.163",
+"url": "https://avd.aquasec.com/nvd/cve-2026-139159",
+"published": "2026-11-30T14:18:34.71Z",
+"aliases": [],
+"first_seen": "2026-12-24T12:36:57+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-139281|huginn/huginn:latest|linux-libc-dev",
+"id": "CVE-2026-139281",
+"component": "huginn/huginn:latest",
+"source": "trivy",
+"title": "kernel: kernel: Firewall bypass via IPv6 fragment header offset truncation",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.8.0-149.149",
+"fixed": "6.8.0-163.163",
+"detail": "linux-libc-dev 6.8.0-149.149, fixed in 6.8.0-163.163",
+"url": "https://avd.aquasec.com/nvd/cve-2026-139281",
+"published": "2026-11-30T14:18:51.293Z",
+"aliases": [],
+"first_seen": "2026-12-24T12:36:57+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-139316|huginn/huginn:latest|linux-libc-dev",
+"id": "CVE-2026-139316",
+"component": "huginn/huginn:latest",
+"source": "trivy",
+"title": "kernel: kernel: Denial of Service via unvalidated IPv6 routing header in BPF",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.8.0-149.149",
+"fixed": "6.8.0-163.163",
+"detail": "linux-libc-dev 6.8.0-149.149, fixed in 6.8.0-163.163",
+"url": "https://avd.aquasec.com/nvd/cve-2026-139316",
+"published": "2026-11-30T14:18:55.907Z",
+"aliases": [],
+"first_seen": "2026-12-24T12:36:57+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-139590|huginn/huginn:latest|linux-libc-dev",
+"id": "CVE-2026-139590",
+"component": "huginn/huginn:latest",
+"source": "trivy",
+"title": "kernel: kernel: Denial of service via race condition during connection teardown in IB/isert",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.8.0-149.149",
+"fixed": "6.8.0-163.163",
+"detail": "linux-libc-dev 6.8.0-149.149, fixed in 6.8.0-163.163",
+"url": "https://avd.aquasec.com/nvd/cve-2026-139590",
+"published": "2026-11-30T14:19:40.663Z",
+"aliases": [],
+"first_seen": "2026-12-24T12:36:57+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-139801|huginn/huginn:latest|linux-libc-dev",
+"id": "CVE-2026-139801",
+"component": "huginn/huginn:latest",
+"source": "trivy",
+"title": "kernel: kernel: Denial of service via missing state validation in KVM nested SVM",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.8.0-149.149",
+"fixed": "6.8.0-163.163",
+"detail": "linux-libc-dev 6.8.0-149.149, fixed in 6.8.0-163.163",
+"url": "https://avd.aquasec.com/nvd/cve-2026-139801",
+"published": "2026-11-30T14:20:14.53Z",
+"aliases": [],
+"first_seen": "2026-12-24T12:36:57+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-99287|huginn/huginn:latest|linux-libc-dev",
+"id": "CVE-2026-99287",
+"component": "huginn/huginn:latest",
+"source": "trivy",
+"title": "kernel: kernel: xen-netback: Denial of Service via double unmapping of shared data rings",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.8.0-149.149",
+"fixed": "6.8.0-163.163",
+"detail": "linux-libc-dev 6.8.0-149.149, fixed in 6.8.0-163.163",
+"url": "https://avd.aquasec.com/nvd/cve-2026-99287",
+"published": "2026-11-10T19:22:32.043Z",
+"aliases": [],
+"first_seen": "2026-12-24T12:36:57+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-99306|huginn/huginn:latest|linux-libc-dev",
+"id": "CVE-2026-99306",
+"component": "huginn/huginn:latest",
+"source": "trivy",
+"title": "kernel: kernel: ceph: Denial of Service via crafted MDS map",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.8.0-149.149",
+"fixed": "6.8.0-163.163",
+"detail": "linux-libc-dev 6.8.0-149.149, fixed in 6.8.0-163.163",
+"url": "https://avd.aquasec.com/nvd/cve-2026-99306",
+"published": "2026-11-16T10:17:05.293Z",
+"aliases": [],
+"first_seen": "2026-12-24T12:36:57+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-99310|huginn/huginn:latest|linux-libc-dev",
+"id": "CVE-2026-99310",
+"component": "huginn/huginn:latest",
+"source": "trivy",
+"title": "kernel: kernel: Denial of Service via use-after-free in nfsd",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.8.0-149.149",
+"fixed": "6.8.0-163.163",
+"detail": "linux-libc-dev 6.8.0-149.149, fixed in 6.8.0-163.163",
+"url": "https://avd.aquasec.com/nvd/cve-2026-99310",
+"published": "2026-11-16T10:17:06.377Z",
+"aliases": [],
+"first_seen": "2026-12-24T12:36:57+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-99343|huginn/huginn:latest|linux-libc-dev",
+"id": "CVE-2026-99343",
+"component": "huginn/huginn:latest",
+"source": "trivy",
+"title": "kernel: kernel: Denial of Service via out-of-bounds access in KVM MMU page walker",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.8.0-149.149",
+"fixed": "6.8.0-163.163",
+"detail": "linux-libc-dev 6.8.0-149.149, fixed in 6.8.0-163.163",
+"url": "https://avd.aquasec.com/nvd/cve-2026-99343",
+"published": "2026-11-19T15:17:45.473Z",
+"aliases": [],
+"first_seen": "2026-12-24T12:36:57+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-99344|huginn/huginn:latest|linux-libc-dev",
+"id": "CVE-2026-99344",
+"component": "huginn/huginn:latest",
+"source": "trivy",
+"title": "kernel: kernel: Denial of service via improper nested guest register handling in KVM",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.8.0-149.149",
+"fixed": "6.8.0-163.163",
+"detail": "linux-libc-dev 6.8.0-149.149, fixed in 6.8.0-163.163",
+"url": "https://avd.aquasec.com/nvd/cve-2026-99344",
+"published": "2026-11-19T15:17:45.59Z",
+"aliases": [],
+"first_seen": "2026-12-24T12:36:57+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-99355|huginn/huginn:latest|linux-libc-dev",
+"id": "CVE-2026-99355",
+"component": "huginn/huginn:latest",
+"source": "trivy",
+"title": "kernel: kernel: Denial of Service via oversized SUNRPC GSS proxy token",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.8.0-149.149",
+"fixed": "6.8.0-163.163",
+"detail": "linux-libc-dev 6.8.0-149.149, fixed in 6.8.0-163.163",
+"url": "https://avd.aquasec.com/nvd/cve-2026-99355",
+"published": "2026-11-19T15:17:46.95Z",
+"aliases": [],
+"first_seen": "2026-12-24T12:36:57+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-99362|huginn/huginn:latest|linux-libc-dev",
+"id": "CVE-2026-99362",
+"component": "huginn/huginn:latest",
+"source": "trivy",
+"title": "kernel: kernel: Out-of-bounds write in nfsd via crafted SEQUENCE compound requests",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.8.0-149.149",
+"fixed": "6.8.0-163.163",
+"detail": "linux-libc-dev 6.8.0-149.149, fixed in 6.8.0-163.163",
+"url": "https://avd.aquasec.com/nvd/cve-2026-99362",
+"published": "2026-11-19T15:17:47.803Z",
+"aliases": [],
+"first_seen": "2026-12-24T12:36:57+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-99366|huginn/huginn:latest|linux-libc-dev",
+"id": "CVE-2026-99366",
+"component": "huginn/huginn:latest",
+"source": "trivy",
+"title": "kernel: kernel: Denial of Service via concurrent session slot replays in nfsd",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.8.0-149.149",
+"fixed": "6.8.0-163.163",
+"detail": "linux-libc-dev 6.8.0-149.149, fixed in 6.8.0-163.163",
+"url": "https://avd.aquasec.com/nvd/cve-2026-99366",
+"published": "2026-11-19T15:17:48.317Z",
+"aliases": [],
+"first_seen": "2026-12-24T12:36:57+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-99441|huginn/huginn:latest|linux-libc-dev",
+"id": "CVE-2026-99441",
+"component": "huginn/huginn:latest",
+"source": "trivy",
+"title": "kernel: kernel: Denial of Service via use-after-free in NVMe target authentication",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.8.0-149.149",
+"fixed": "6.8.0-163.163",
+"detail": "linux-libc-dev 6.8.0-149.149, fixed in 6.8.0-163.163",
+"url": "https://avd.aquasec.com/nvd/cve-2026-99441",
+"published": "2026-11-19T15:17:57.68Z",
+"aliases": [],
+"first_seen": "2026-12-24T12:36:57+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-99460|huginn/huginn:latest|linux-libc-dev",
+"id": "CVE-2026-99460",
+"component": "huginn/huginn:latest",
+"source": "trivy",
+"title": "kernel: kernel: Denial of Service via use-after-free during MPTCP request socket cloning",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.8.0-149.149",
+"fixed": "6.8.0-163.163",
+"detail": "linux-libc-dev 6.8.0-149.149, fixed in 6.8.0-163.163",
+"url": "https://avd.aquasec.com/nvd/cve-2026-99460",
+"published": "2026-11-19T15:18:00.05Z",
+"aliases": [],
+"first_seen": "2026-12-24T12:36:57+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-99540|huginn/huginn:latest|linux-libc-dev",
+"id": "CVE-2026-99540",
+"component": "huginn/huginn:latest",
+"source": "trivy",
+"title": "kernel: kernel: Denial of Service in ksmbd via use-after-free during directory enumeration",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.8.0-149.149",
+"fixed": "6.8.0-163.163",
+"detail": "linux-libc-dev 6.8.0-149.149, fixed in 6.8.0-163.163",
+"url": "https://avd.aquasec.com/nvd/cve-2026-99540",
+"published": "2026-11-19T15:18:10.04Z",
+"aliases": [],
+"first_seen": "2026-12-24T12:36:57+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-99590|huginn/huginn:latest|linux-libc-dev",
+"id": "CVE-2026-99590",
+"component": "huginn/huginn:latest",
+"source": "trivy",
+"title": "kernel: kernel: Ceph: out-of-bounds write via oversized inline data",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.8.0-149.149",
+"fixed": "6.8.0-163.163",
+"detail": "linux-libc-dev 6.8.0-149.149, fixed in 6.8.0-163.163",
+"url": "https://avd.aquasec.com/nvd/cve-2026-99590",
+"published": "2026-11-20T06:17:50.553Z",
+"aliases": [],
+"first_seen": "2026-12-24T12:36:57+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-99676|huginn/huginn:latest|linux-libc-dev",
+"id": "CVE-2026-99676",
+"component": "huginn/huginn:latest",
+"source": "trivy",
+"title": "kernel: kernel: Denial of Service via improper socket reference count memory ordering",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.8.0-149.149",
+"fixed": "6.8.0-163.163",
+"detail": "linux-libc-dev 6.8.0-149.149, fixed in 6.8.0-163.163",
+"url": "https://avd.aquasec.com/nvd/cve-2026-99676",
+"published": "2026-11-20T06:18:02.34Z",
+"aliases": [],
+"first_seen": "2026-12-24T12:36:57+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-99852|huginn/huginn:latest|linux-libc-dev",
+"id": "CVE-2026-99852",
+"component": "huginn/huginn:latest",
+"source": "trivy",
+"title": "kernel: kernel: Denial of Service via improper plug cleanup in NVMe target",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.8.0-149.149",
+"fixed": "6.8.0-163.163",
+"detail": "linux-libc-dev 6.8.0-149.149, fixed in 6.8.0-163.163",
+"url": "https://avd.aquasec.com/nvd/cve-2026-99852",
+"published": "2026-11-30T14:20:18.68Z",
+"aliases": [],
+"first_seen": "2026-12-24T12:36:57+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-99890|huginn/huginn:latest|linux-libc-dev",
+"id": "CVE-2026-99890",
+"component": "huginn/huginn:latest",
+"source": "trivy",
+"title": "kernel: kernel: Denial of Service via integer overflow in Ceph metadata reply handling",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.8.0-149.149",
+"fixed": "6.8.0-163.163",
+"detail": "linux-libc-dev 6.8.0-149.149, fixed in 6.8.0-163.163",
+"url": "https://avd.aquasec.com/nvd/cve-2026-99890",
+"published": "2026-11-30T14:20:23.993Z",
+"aliases": [],
+"first_seen": "2026-12-24T12:36:57+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-99896|huginn/huginn:latest|linux-libc-dev",
+"id": "CVE-2026-99896",
+"component": "huginn/huginn:latest",
+"source": "trivy",
+"title": "kernel: kernel: Out-of-bounds write via integer overflow in Ceph readdir reply handling",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.8.0-149.149",
+"fixed": "6.8.0-163.163",
+"detail": "linux-libc-dev 6.8.0-149.149, fixed in 6.8.0-163.163",
+"url": "https://avd.aquasec.com/nvd/cve-2026-99896",
+"published": "2026-11-30T14:20:24.91Z",
+"aliases": [],
+"first_seen": "2026-12-24T12:36:57+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-111108|opensearchproject/opensearch:2.19.8|org.apache.kafka:kafka-clients",
+"id": "CVE-2026-111108",
+"component": "opensearchproject/opensearch:2.19.8",
+"source": "trivy",
+"title": "org.apache.kafka/kafka-clients: Apache kafka: Denial of Service via excessive memory allocation during request parsing",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "org.apache.kafka:kafka-clients",
+"installed": "3.9.2",
+"fixed": "4.2.2, 4.3.2",
+"detail": "org.apache.kafka:kafka-clients 3.9.2, fixed in 4.2.2, 4.3.2",
+"url": "https://avd.aquasec.com/nvd/cve-2026-111108",
+"published": "2026-10-28T17:17:38.433Z",
+"aliases": [],
+"first_seen": "2026-12-24T12:36:57+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-111115|opensearchproject/opensearch:2.19.8|org.apache.kafka:kafka-clients",
+"id": "CVE-2026-111115",
+"component": "opensearchproject/opensearch:2.19.8",
+"source": "trivy",
+"title": "org.apache.kafka/kafka-clients: Apache Kafka: Denial of Service via uncontrolled memory allocation in flexible request headers",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "org.apache.kafka:kafka-clients",
+"installed": "3.9.2",
+"fixed": "4.2.2, 4.3.2",
+"detail": "org.apache.kafka:kafka-clients 3.9.2, fixed in 4.2.2, 4.3.2",
+"url": "https://avd.aquasec.com/nvd/cve-2026-111115",
+"published": "2026-10-28T17:17:38.567Z",
+"aliases": [],
+"first_seen": "2026-12-24T12:36:57+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-133059|Moodle",
+"id": "CVE-2026-133059",
+"component": "Moodle",
+"source": "nvd",
+"title": "A flaw was found in Moodle. The grade feedback web service does not properly verify group and course enrolment permissions. An authenticated user with non-editing teacher privileges can exploit this vulnerability to access grade feedback an",
+"severity": "MEDIUM",
+"score": 4.3,
+"ranges": [
+{
+"v": "*",
+"ee": "4.5.16"
+},
+{
+"v": "*",
+"si": "5.0.0",
+"ee": "5.1.0"
+},
+{
+"v": "*",
+"se": "5.1.0",
+"ee": "5.1.9"
+},
+{
+"v": "*",
+"si": "5.2.0",
+"ee": "5.2.5"
+},
+{
+"v": "*",
+"si": "5.3.0",
+"ee": "5.3.1"
+}
+],
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133059",
+"published": "2026-11-19T16:21:19.477",
+"aliases": [],
+"affected": null,
+"detail": "version not pinned, check",
+"first_seen": "2026-12-24T12:36:57+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-133061|Moodle",
+"id": "CVE-2026-133061",
+"component": "Moodle",
+"source": "nvd",
+"title": "A flaw was found in Moodle. Due to a missing capability check in the grade items web service, an authenticated user with a student role can view the names of all grade items in a course, including those intended to be hidden. This flaw lead",
+"severity": "MEDIUM",
+"score": 4.3,
+"ranges": [
+{
+"v": "*",
+"ee": "4.5.16"
+},
+{
+"v": "*",
+"si": "5.0.0",
+"ee": "5.1.0"
+},
+{
+"v": "*",
+"se": "5.1.0",
+"ee": "5.1.9"
+},
+{
+"v": "*",
+"si": "5.2.0",
+"ee": "5.2.5"
+},
+{
+"v": "*",
+"si": "5.3.0",
+"ee": "5.3.1"
+}
+],
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133061",
+"published": "2026-11-19T16:21:19.740",
+"aliases": [],
+"affected": null,
+"detail": "version not pinned, check",
+"first_seen": "2026-12-24T12:36:57+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-133062|Moodle",
+"id": "CVE-2026-133062",
+"component": "Moodle",
+"source": "nvd",
+"title": "A flaw was found in Moodle's external database enrolment plugin. Insufficient sanitization of data passed to queries against the external database allows an authenticated user with course editing permissions to perform a Structured Query La",
+"severity": "HIGH",
+"score": 7.5,
+"ranges": [
+{
+"v": "*",
+"ee": "4.5.16"
+},
+{
+"v": "*",
+"si": "5.0.0",
+"ee": "5.1.0"
+},
+{
+"v": "*",
+"se": "5.1.0",
+"ee": "5.1.9"
+},
+{
+"v": "*",
+"si": "5.2.0",
+"ee": "5.2.5"
+},
+{
+"v": "*",
+"si": "5.3.0",
+"ee": "5.3.1"
+}
+],
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133062",
+"published": "2026-11-19T16:21:19.867",
+"aliases": [],
+"affected": null,
+"detail": "version not pinned, check",
+"first_seen": "2026-12-24T12:36:57+00:00",
+"status": "open"
+},
+{
 "key": "CVE-2026-93603|flowiseai/flowise:latest|vm2",
 "id": "CVE-2026-93603",
 "component": "flowiseai/flowise:latest",
@@ -5130,738 +5814,6 @@
 "published": "2026-12-16T15:23:55Z",
 "affected": null,
 "detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-77r9-6fg8-qc32|Coraza WAF",
-"id": "GHSA-77r9-6fg8-qc32",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "t:removeComments ends a C-style comment at an HTML comment terminator",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-77r9-6fg8-qc32",
-"published": "2026-12-16T15:23:54Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-77g8-6c73-226c|Coraza WAF",
-"id": "GHSA-77g8-6c73-226c",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "TX:0 to TX:10 exist before any capture, so a rule counting a missing capture never matches",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-77g8-6c73-226c",
-"published": "2026-12-16T15:23:54Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-6qxq-vj9m-fwjv|Coraza WAF",
-"id": "GHSA-6qxq-vj9m-fwjv",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "Multipart part header name containing a space raises no MULTIPART_STRICT_ERROR",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-6qxq-vj9m-fwjv",
-"published": "2026-12-16T15:23:53Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-6vgf-w5jm-c73f|Coraza WAF",
-"id": "GHSA-6vgf-w5jm-c73f",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "t:normalizePathWin drops the parent reference of a drive-relative path",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.8.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-6vgf-w5jm-c73f",
-"published": "2026-12-16T15:23:53Z",
-"affected": null,
-"detail": "vulnerable >= 3.8.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-6x9j-3xrj-6429|Coraza WAF",
-"id": "GHSA-6x9j-3xrj-6429",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "Multipart processor misreads Content-Disposition parameter names and types",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-6x9j-3xrj-6429",
-"published": "2026-12-16T15:23:53Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-7734-j387-57m9|Coraza WAF",
-"id": "GHSA-7734-j387-57m9",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "Body processor selection rules miss a Content-Type with leading Unicode white space",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-7734-j387-57m9",
-"published": "2026-12-16T15:23:53Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-6mcm-5v9h-vh74|Coraza WAF",
-"id": "GHSA-6mcm-5v9h-vh74",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "Multipart part-header lines ended by a bare LF are not flagged",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-6mcm-5v9h-vh74",
-"published": "2026-12-16T15:23:51Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-6qr9-75qr-2cxg|Coraza WAF",
-"id": "GHSA-6qr9-75qr-2cxg",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "Folded multipart part header lines do not set MULTIPART_STRICT_ERROR",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-6qr9-75qr-2cxg",
-"published": "2026-12-16T15:23:51Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-5cfh-hv76-qvwv|Coraza WAF",
-"id": "GHSA-5cfh-hv76-qvwv",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "HTTP middleware rebuilds a request-target that starts with // as an absolute URI",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-5cfh-hv76-qvwv",
-"published": "2026-12-16T15:23:51Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-476w-rjr7-28gj|Coraza WAF",
-"id": "GHSA-476w-rjr7-28gj",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "http middleware leaves response headers with non-canonical keys in place after an interruption",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.2.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-476w-rjr7-28gj",
-"published": "2026-12-16T15:23:50Z",
-"affected": null,
-"detail": "vulnerable >= 3.2.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-4hh9-mcr9-r7qf|Coraza WAF",
-"id": "GHSA-4hh9-mcr9-r7qf",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "HTTP middleware sends response headers that phase 3 did not inspect",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.1.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-4hh9-mcr9-r7qf",
-"published": "2026-12-16T15:23:50Z",
-"affected": null,
-"detail": "vulnerable >= 3.1.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-46hp-fr95-c3w9|Coraza WAF",
-"id": "GHSA-46hp-fr95-c3w9",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "Relative setvar wraps a TX counter on integer overflow",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-46hp-fr95-c3w9",
-"published": "2026-12-16T15:23:50Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-5jrw-38v3-xj72|Coraza WAF",
-"id": "GHSA-5jrw-38v3-xj72",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "Multiphase evaluation skips chained targets that are filled after the chain's first phase",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-5jrw-38v3-xj72",
-"published": "2026-12-16T15:23:50Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-5jw3-qm44-qcxx|Coraza WAF",
-"id": "GHSA-5jw3-qm44-qcxx",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "urlencoded body processor drops an argument whose name differs from another only in letter case",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-5jw3-qm44-qcxx",
-"published": "2026-12-16T15:23:50Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-3vxq-gfx4-w82x|Coraza WAF",
-"id": "GHSA-3vxq-gfx4-w82x",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "Cookie parser trims a leading space that net/http keeps in the cookie value",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.8.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-3vxq-gfx4-w82x",
-"published": "2026-12-16T15:23:47Z",
-"affected": null,
-"detail": "vulnerable >= 3.8.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-3pmc-j95f-gx8g|Coraza WAF",
-"id": "GHSA-3pmc-j95f-gx8g",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "Multipart body that ends inside a part header block is not flagged",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-3pmc-j95f-gx8g",
-"published": "2026-12-16T15:23:47Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-3hrg-2gr4-m5mx|Coraza WAF",
-"id": "GHSA-3hrg-2gr4-m5mx",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "Multiphase evaluation drops ARGS_PATH from rules that target ARGS",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-3hrg-2gr4-m5mx",
-"published": "2026-12-16T15:23:47Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-3mq2-3vv7-mcf8|Coraza WAF",
-"id": "GHSA-3mq2-3vv7-mcf8",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "setenv does not expand macros in the variable name",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-3mq2-3vv7-mcf8",
-"published": "2026-12-16T15:23:47Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-3jc2-52pg-prmc|Coraza WAF",
-"id": "GHSA-3jc2-52pg-prmc",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "@validateSchema validates the parsed request body instead of the rule's variable",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.4.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-3jc2-52pg-prmc",
-"published": "2026-12-16T15:23:46Z",
-"affected": null,
-"detail": "vulnerable >= 3.4.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-3mv2-px53-9pfm|Coraza WAF",
-"id": "GHSA-3mv2-px53-9pfm",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "@validateNid stops after ten candidates and numbers its capture by candidate",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-3mv2-px53-9pfm",
-"published": "2026-12-16T15:23:46Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-4346-9327-m44c|Coraza WAF",
-"id": "GHSA-4346-9327-m44c",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "Target exclusions ignore case in builds with case-sensitive argument keys",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.2.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-4346-9327-m44c",
-"published": "2026-12-16T15:23:46Z",
-"affected": null,
-"detail": "vulnerable >= 3.2.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-44c3-hgxx-vp28|Coraza WAF",
-"id": "GHSA-44c3-hgxx-vp28",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "@validateSchema validates JSON documents of unbounded width",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.4.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-44c3-hgxx-vp28",
-"published": "2026-12-16T15:23:46Z",
-"affected": null,
-"detail": "vulnerable >= 3.4.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-27h8-q3p9-wx4g|Coraza WAF",
-"id": "GHSA-27h8-q3p9-wx4g",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "MATCHED_VAR_NAME reports REQUEST_XML for a match through XML",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-27h8-q3p9-wx4g",
-"published": "2026-12-16T15:23:43Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-2ch7-3w32-hp44|Coraza WAF",
-"id": "GHSA-2ch7-3w32-hp44",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "XML body processor does not normalise whitespace in attribute values",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-2ch7-3w32-hp44",
-"published": "2026-12-16T15:23:43Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-2vq9-cx49-g4gr|Coraza WAF",
-"id": "GHSA-2vq9-cx49-g4gr",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "@restpath matches its path template anywhere in the value, not from the start",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-2vq9-cx49-g4gr",
-"published": "2026-12-16T15:23:43Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-3h53-cwpg-pcm8|Coraza WAF",
-"id": "GHSA-3h53-cwpg-pcm8",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "@inspectFile treats a non-zero exit status as no match",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.3.3, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-3h53-cwpg-pcm8",
-"published": "2026-12-16T15:23:43Z",
-"affected": null,
-"detail": "vulnerable >= 3.3.3, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-2pff-7gg5-xxqp|Coraza WAF",
-"id": "GHSA-2pff-7gg5-xxqp",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "Multiphase evaluation skips the last chain rule's actions when a chain is re-evaluated",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-2pff-7gg5-xxqp",
-"published": "2026-12-16T15:23:43Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-3gxj-xf5g-hxv4|Coraza WAF",
-"id": "GHSA-3gxj-xf5g-hxv4",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "Multiphase evaluation runs rules before the variables in their macros are set",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-3gxj-xf5g-hxv4",
-"published": "2026-12-16T15:23:43Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-3c8f-9qqq-84pv|Coraza WAF",
-"id": "GHSA-3c8f-9qqq-84pv",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "ARGS_COMBINED_SIZE does not count the values in ARGS_PATH",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-3c8f-9qqq-84pv",
-"published": "2026-12-16T15:23:43Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-269p-8pf3-v476|Coraza WAF",
-"id": "GHSA-269p-8pf3-v476",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "matchVariable keeps one copy of a long variable key per matched value",
-"severity": "HIGH",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-269p-8pf3-v476",
-"published": "2026-12-16T15:23:43Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-vxff-vvgh-c3c4|Coraza WAF",
-"id": "GHSA-vxff-vvgh-c3c4",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "MATCHED_VAR_NAME has no colon for a collection element with an empty key",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-vxff-vvgh-c3c4",
-"published": "2026-12-16T15:23:29Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-121885|Podman",
-"id": "CVE-2026-121885",
-"aliases": [
-"GHSA-55rm-rwr7-q2wr"
-],
-"component": "Podman",
-"source": "ghsa",
-"title": "The `podman auto-update` may restart arbitrary systemd units based from the image labels",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= v1.8.2, <v6.2.0",
-"v6.2.0"
-],
-[
-">= v1.8.2, <v5.8.10",
-"v5.8.10"
-]
-],
-"url": "https://github.com/podman-container-tools/podman/security/advisories/GHSA-55rm-rwr7-q2wr",
-"published": "2026-11-10T19:56:52Z",
-"affected": null,
-"detail": "vulnerable >= v1.8.2, <v6.2.0, fixed in v6.2.0; vulnerable >= v1.8.2, <v5.8.10, fixed in v5.8.10",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-94603|Podman",
-"id": "CVE-2026-94603",
-"aliases": [
-"GHSA-2cvf-wqm6-wr9g"
-],
-"component": "Podman",
-"source": "ghsa",
-"title": "The `podman run` command can be instructed to disable almost all sandboxing - including user-requested sandboxing - by image annotation",
-"severity": "CRITICAL",
-"ranges": [
-[
-">= v4.4.0",
-"v5.8.8"
-],
-[
-">= v4.4.0",
-"v6.1.3"
-]
-],
-"url": "https://github.com/podman-container-tools/podman/security/advisories/GHSA-2cvf-wqm6-wr9g",
-"published": "2026-09-29T15:26:59Z",
-"affected": null,
-"detail": "vulnerable >= v4.4.0, fixed in v5.8.8; vulnerable >= v4.4.0, fixed in v6.1.3",
-"first_seen": "2026-12-17T14:48:23+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-19730|Podman",
-"id": "CVE-2026-19730",
-"aliases": [
-"GHSA-fx76-2j3w-2mx6"
-],
-"component": "Podman",
-"source": "ghsa",
-"title": "podman quadlet install --replace does not fully replace the old file",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 5.7.0",
-"v5.8.6"
-],
-[
-"None",
-"v6.0.0"
-]
-],
-"url": "https://github.com/podman-container-tools/podman/security/advisories/GHSA-fx76-2j3w-2mx6",
-"published": "2026-08-13T17:06:55Z",
-"affected": null,
-"detail": "vulnerable >= 5.7.0, fixed in v5.8.6; vulnerable None, fixed in v6.0.0",
 "first_seen": "2026-12-17T14:48:23+00:00",
 "status": "open"
 }
